@@ -17,7 +17,9 @@
 
 ### AWS Entry Point
 - **Public ALB DNS**: `prod-rhea-alb-public-399083168.us-east-1.elb.amazonaws.com`
-- **Region**: `us-east-1` — **Account**: `700030738169` — **Profile**: `lumuin-tech`
+- **Region**: `us-east-1`
+- **Account**: `700030738169`
+- **Profile**: `lumuin-tech`
 - **ECS Cluster**: `prod-rhea-cluster`
 
 ### Infrastructure Verification Commands
@@ -275,3 +277,4 @@ All original servers remain live. DNS is the only change — no servers were mod
 ## 8. One-time Scripts
 
 - `setup-agripad-aws.sh` — idempotent script (Rhea-Backend repo root) that provisions all Agripad AWS resources in one run: ECR repos, IAM roles, target groups, ALB rules, IAM policy update
+
